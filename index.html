@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/Assests/Fonts/IRANSansX-Bold.woff">
+    <link rel="stylesheet" href="/Assests/Fonts/IRANSansX-Medium.woff">
+    <link rel="stylesheet" href="/Assests/Fonts/IRANSansX-Regular.woff">
+    <link rel="stylesheet" href="style.css">
+    <title>Customer-Order-Form</title>
+</head>
+<body>
+    <section class="main__container">
+        <main class="main-content">
+            <div class="your__user__information" >
+                <span class="user__info">اطلاعات کاربری</span>
+                <span class="your__info">شما</span>
+            </div>
+            <form>
+                <div class="section-header">
+                    <h5 class="section-title">اطلاعات تحویل گیرنده</h5>
+                 </div>
+                 <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label" for="receiver-name">نام و نام خانوادگی</label>
+                        <input class="form-input" type="text" value="نویده دانشگر" readonly>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="user-name"> شماره تماس گیرنده</label>
+                             <input class="form-input" type="text" value="۰۹۱۲۱۲۳۴۵۶۷۸۹" readonly>
+                    </div>
+                </div>
+                <div class="address-section">
+                   <div class="section-header">
+                       <h2 class="section-title">آدرس تحویل</h2>
+                       <span class="choose-address"> + انتخاب آدرس</span>
+                   </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label" for="province">استان</label>
+                            <div class="input-with-icon-wrapper">
+                                  <input class="form-input" type="text" id="province" value="تهران" disabled>
+                                  <img class="input-icon" src="../Assests/Images/svg/arrow-down.svg" alt="">
+                            </div>
+                          
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="city">شهر</label>
+                            <div class="input-with-icon-wrapper">
+                                <input class="form-input" type="text" id="province" value="تهران" disabled>
+                                <img class="input-icon" src="../Assests/Images/svg/arrow-down.svg" alt="arrow-down">
+                          </div>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label" for="plaque">پلاک</label>
+                            <input class="form-input" type="text" id="plaque" value="۱۰">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="postal-code">کدپستی</label>
+                            <input class="form-input" type="text" id="postal-code" value="۳۲۱۲۵۶۳۷۴۹۰">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="full-address">نشانی پستی</label>
+                        <textarea class="form-textarea" id="full-address" rows="3">تهران، خیابان قیطریه، منطقه ۱، بلوار کاوه، </textarea>
+                    </div>
+                </div>
+
+                <div class="shipping-section">
+                    <div class="section-header">
+                        <span class="section-title-choose">انتخاب
+                            <span class="section-title-send">نحوه ارسال</span>
+                        </span>
+                        <span class="cart-summary-badge">۳ محصول در سبد خرید</span>
+                    </div>
+                    <div class="shipping-options-container">
+                        <div class="shipping-option shipping-option">
+                            <label class="shipping-option-label">
+                                <img class="tick-red" src="../Assests/Images/svg/tick.svg" alt="">
+                                <span class="shipping-option-tipax">
+                                تیپاکس با بیمه (۱ تا ۳ روز کاری)
+                            </label>
+                            <span class="price-sending-option">
+                                <span class="shipping-option-price">۵۰,۰۰۰</span>
+                                <span class="price-unit">تومان</span>
+                            </span>
+                        </div>
+                         <div class="shipping-option">
+                            <label class="shipping-option-label">
+                                <img class="mini-square" src="../Assests/Images/svg/little-square.svg" alt="">
+                                <span class="shipping-option-pishtaz">
+                                پست پیشتاز (۲ تا ۵ روز کاری)
+                            </label>
+                            <span class="price-sending-option">
+                                <span class="shipping-option-price">۸۰,۰۰۰</span>
+                                <span class="price-unit">تومان</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </main>
+
+        <aside class="sidebar">
+            <div class="sidebar-title">
+                  <span class="sidebar-title-info">اطلاعات 
+                <span class="sidebar-buy">خرید</span>
+            </span>
+            </div>
+          
+            <div class="cart-items-list">
+                <div class="cart-item">
+                    <img class="cart-item-image" src="../Assests/Images/1.png" alt="عطر زنانه">
+                    <div class="item-details">
+                        <div class="item-info-top">
+                            <div class="product-name-block">
+                                <p class="item-details-name-en">Hugo Just Different</p>
+                        <p class="item-details-name-fa">هوگو بوس جاست دیفرنت</p>
+                            </div>
+                            <span class="product__volume">
+                                <span class="product-volume">۱۰۰</span>
+                                <span class="product-volume-size">میل</span>
+                                </span>
+                        </div>
+                        <div class="item-controls">
+                            <span class="item__price">
+                            <span class="item-price">۱,۵۵۰,۰۰۰</span>
+                            <span class="unit-price">تومان</span>
+                            </span>
+                            <span class="quantity-selector">
+                                <span class="plus-selector">+</span>
+                                <span class="one-selector">۱</span>
+                                <span class="trash-image">
+                                    <img class="trash-selector" src="../Assests/Images/svg/trash.svg"></img>  
+                                 </span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <div class="cart-item">
+                    <img class="cart-item-image" src="../Assests/Images/2.png" alt="عطر زنانه">
+                    <div class="item-details">
+                        <div class="item-info-top">
+                            <div class="product-name-block">
+                                <p class="item-details-name-en">Hugo Just Different</p>
+                        <p class="item-details-name-fa">هوگو بوس جاست دیفرنت</p>
+                            </div>
+                            <span class="product__volume">
+                            <span class="product-volume">۱۰۰</span>
+                            <span class="product-volume-size">میل</span>
+                            </span>
+                        </div>
+                        <div class="item-controls">
+                            <span class="item__price">
+                            <span class="item-price">۱,۵۵۰,۰۰۰</span>
+                            <span class="unit-price">تومان</span>
+                            </span>
+                            <span class="quantity-selector">
+                                <span class="plus-selector">+</span>
+                                <span class="one-selector">۱</span>
+                                <span class="trash-image">
+                                    <img class="trash-selector" src="../Assests/Images/svg/trash.svg"></img>  
+                                 </span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <div class="cart-item">
+                    <img class="cart-item-image" src="../Assests/Images/3.png" alt="عطر زنانه">
+                    <div class="item-details">
+                        <div class="item-info-top">
+                            <div class="product-name-block">
+                                <p class="item-details-name-en">Hugo Just Different</p>
+                        <p class="item-details-name-fa">هوگو بوس جاست دیفرنت</p>
+                            </div>
+                            <span class="product__volume">
+                                <span class="product-volume">۱۰۰</span>
+                                <span class="product-volume-size">میل</span>
+                                </span>
+                        </div>
+                        <div class="item-controls">
+                            <span class="item__price">
+                            <span class="item-price">۱,۵۵۰,۰۰۰</span>
+                            <span class="unit-price">تومان</span>
+                            </span>
+                            <span class="quantity-selector">
+                                <span class="plus-selector">+</span>
+                                <span class="one-selector">۱</span>
+                                <span class="trash-image">
+                                   <img class="trash-selector" src="../Assests/Images/svg/trash.svg"></img>  
+                                </span>
+                               
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="summary-section">
+                    <div class="summary-row"><span class="your-buy">خرید شما:</span>
+                    <span class="your-buy-price">۴,۶۵۰,۰۰۰</span>
+                    <span class="total-cost-unit">تومان</span>
+                </div>
+                <div class="summary-row"><span>هزینه ارسال:</span>
+                    <span class="your-buy-price">۰ </span>
+                    <span class="total-cost-unit">تومان</span>
+                </div>
+                <span class="summary-total">
+                <span class="total-payment">مبلغ قابل پرداخت:</span>
+                <span class="total-cost">۸,۴۵۰,۰۰۰ </span>
+                <span class="total-cost-unit">تومان</span>
+            </span>
+        </div>
+
+            <div class="payment-gateway-notice">
+                <span class="zibal-payment">
+                    <img class="zibal-icon" src="../Assests/Images/svg/zarrin-pal-logo.svg" alt="">
+                </span>
+                <span class="zipal-container-text">
+                    <span class="payment-gateway-text">پرداخت امن با کارت‌های عضو شتاب از طریق</span>
+                <span class="zipal-port">درگاه زیپال</span>
+                </span>
+            </div>
+            <button class="checkout-button">پرداخت و خرید محصول</button>
+        </aside>
+    </section>
+</body>
+</html>
